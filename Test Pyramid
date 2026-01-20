@@ -1,0 +1,86 @@
+Test Pyramid Assignment
+1. Why test pyramid is important? Explain in detail
+Test Pyramid:
+For effective testing of applications it is important to adopt a test pyramid when building test cases. 
+The test pyramid represents different types of testing, their proposed share in all of the test cases that you want to run, and their return on investment.
+The Test Pyramid is a testing strategy that explains how many tests should exist at each level of the application.
+It has three layers:
+Unit Tests – Base (largest layer)
+Integration / API Tests – Middle layer
+UI / End-to-End Tests – Top (smallest layer)
+
+The shape of a pyramid means:
+More low-level tests
+Fewer high-level tests
+
+Test Pyramid is Important:
+1. Faster Feedback
+Unit tests run very fast.
+Developers get feedback within seconds.
+Bugs are detected early, before they reach UI.
+ Example:
+If a salary calculation method is wrong, unit tests catch it instantly without opening a browser.
+
+2. Cost-Effective Testing
+Fixing defects early is cheaper.
+UI tests need browsers, environments, test data → high maintenance cost.
+Unit tests are cheap and easy to maintain.
+Finding a bug in production costs much more than finding it in unit testing.
+
+3. Reduced UI Test Failures
+UI tests are slow and flaky (network, browser, environment issues).
+The pyramid suggests less UI tests and more stable lower-level tests.
+Instead of testing every scenario via UI, test logic through API/unit tests.
+
+4. Better Test Coverage
+Unit tests cover business logic thoroughly.
+Integration tests verify interaction between components.
+UI tests focus only on critical user journeys.
+ Result: High coverage with less effort.
+
+5. Supports Agile & CI/CD
+Agile needs continuous testing.
+CI/CD pipelines need fast and reliable tests.
+Test Pyramid fits perfectly with DevOps and automation.
+
+
+2. What is Agile Test Quadrant? If i have to do Experience Based Testing, which test quadrant i need to choose and why?
+Agile Quadrant:
+A visual framework that categorizes software testing into four areas to help Agile teams plan comprehensive testing, 
+balancing technology-focused tests (supporting development) with business-focused tests (critiquing the product). 
+It guides teams to ensure all crucial test types—like unit, performance, usability, and acceptance tests—are considered
+within each iteration for building the right product (Q2, Q3) and building the product right (Q1, Q4).
+The Four Quadrants
+Q1: Technology Facing (Supports the Team): Focuses on internal code quality, helping developers build the product correctly.
+Tests: Unit Tests, Component Tests, Integration Tests, Deployment Tests (often automated).
+Q2: Business Facing (Supports the Team): Validates business features and requirements from a user's perspective.
+Tests: Story Tests, Functional Tests, Acceptance Tests (aimed at meeting criteria).
+Q3: Business Facing (Critiques the Product): Challenges the product to ensure it's the right product, focusing on user experience.
+Tests: Usability Tests, Exploratory Tests, User Acceptance Tests (UAT) (often manual).
+Q4: Technology Facing (Critiques the Product): Assesses the system's non-functional aspects and overall resilience.
+Tests: Performance Tests, Security Tests, Load Tests, Scalability Tests (complex, often automated). 
+
+Key Purpose
+Balanced Coverage: Ensures a mix of automated and manual, technical and business-focused tests.
+Holistic View: Moves beyond just functional testing to include performance, usability, and security.
+Guidance, Not Strict Order: The numbering doesn't dictate execution sequence; testing types are chosen based on project needs in each iteration
+
+Experience-Based Testing:Quadrant 3
+Experience-Based Testing relies on tester intuition, domain knowledge, and exploratory techniques rather than predefined scripts.
+This aligns with Quadrant 3, which is business-facing and critiques the product.
+Quadrant 3:
+It emphasizes exploratory testing, usability, and user scenarios.
+Helps uncover issues that scripted tests may miss.
+Ensures the product delivers real value and meets user expectations.
+
+Risk: Over-reliance on exploratory testing without automation can slow regression cycles.
+Balance: Use Q3 for experience-based insights but combine with Q1/Q2 automation for coverage.
+Outcome: Q3 ensures product quality from a user’s perspective, complementing technical tests in Q1 and Q4.
+
+
+
+
+
+
+
+
